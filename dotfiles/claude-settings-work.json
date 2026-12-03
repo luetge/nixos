@@ -32,7 +32,7 @@
       "Bash(uv run pytest:*)"
     ]
   },
-  "model": "claude-fable-5-1[1m]",
+  "model": "fable[1m]",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -80,6 +80,14 @@
     "rust-analyzer-lsp@claude-plugins-official": true,
     "last30days@last30days-skill": true,
     "swift-lsp@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "inait": {
+      "source": {
+        "source": "github",
+        "repo": "iam-digital-brain/inait-plugins"
+      }
+    }
   },
   "alwaysThinkingEnabled": true,
   "tui": "fullscreen",
