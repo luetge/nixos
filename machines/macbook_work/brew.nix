@@ -21,6 +21,9 @@
     masApps = {
       "Todoist: To-Do List & Tasks" = 585829637;
       "1Password for Safari" = 1569813296;
+      "Instapaper" = 288545208;
+      "reMarkable" = 1276493162;
+      "Xcode" = 497799835;
     };
     casks = [
       "1password"
@@ -39,7 +42,7 @@
       "vlc"
       "firefox"
       "zoom"
-      "remarkable"
+      # "remarkable"
       "steam"
       "zed"
       "microsoft-azure-storage-explorer"
